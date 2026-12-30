@@ -4,62 +4,183 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Art's Detailing 209 | Professional Auto Detailing</title>
-<meta name="description" content="Give your vehicle the care it deserves. Contact Art's Detailing 209 at (209) 410-2799 for professional vehicle detailing.">
+
+<title>Art's Detailing 209 | Premium Auto Detailing</title>
+<meta name="description" content="Art's Detailing 209. Give your vehicle a premium clean and shine. Call (209) 410-2799.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --red: #e32636;
-  --black: #090909;
-  --dark: #151515;
-  --gray: #999;
-  --white: #fff;
+  --red: #e21b2d;
+  --red-dark: #a90e1d;
+  --black: #080808;
+  --dark: #101010;
+  --panel: #171717;
+  --white: #f8f8f8;
+  --muted: #a1a1a1;
+  --line: rgba(255,255,255,.12);
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
   background: var(--black);
   color: var(--white);
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+body, button, input, textarea {
+  font-family: 'Inter', sans-serif;
 }
 
 a {
-  color: inherit;
   text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  width: 100%;
 }
 
 .container {
-  width: 90%;
-  max-width: 1200px;
+  width: min(1180px, 90%);
   margin: auto;
 }
 
+.condensed {
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+}
+
+.red {
+  color: var(--red);
+}
+
+/* NAVIGATION */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(7,7,7,.78);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+.logo small {
+  display: block;
+  color: #aaa;
+  font-family: 'Inter', sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a:not(.nav-cta) {
+  color: #ccc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  transition: .25s;
+}
+
+.nav-links a:hover {
+  color: var(--red);
+}
+
+.nav-cta {
+  background: var(--red);
+  padding: 13px 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.nav-cta:hover {
+  background: white;
+  color: black;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: white;
+  border: 0;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+
 .btn {
-  display: inline-block;
-  padding: 14px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 17px 25px;
   background: var(--red);
   color: white;
-  font-weight: bold;
-  border-radius: 4px;
+  border: 1px solid var(--red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
   transition: .3s;
-  border: 2px solid var(--red);
 }
 
 .btn:hover {
-  background: transparent;
-  color: var(--red);
+  background: white;
+  border-color: white;
+  color: black;
+  transform: translateY(-3px);
 }
 
 .btn-outline {
   background: transparent;
-  border: 2px solid white;
+  border-color: rgba(255,255,255,.45);
 }
 
 .btn-outline:hover {
@@ -67,193 +188,238 @@ a {
   color: black;
 }
 
-/* NAVIGATION */
-
-header {
-  background: rgba(8,8,8,.97);
-  border-bottom: 1px solid #292929;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-nav {
-  min-height: 78px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.logo {
-  font-size: 23px;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.logo span {
-  color: var(--red);
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-}
-
-.nav-links a {
-  font-size: 14px;
-  font-weight: bold;
-  transition: .2s;
-}
-
-.nav-links a:hover {
-  color: var(--red);
-}
-
-.menu-btn {
-  display: none;
-  background: none;
-  color: white;
-  border: none;
-  font-size: 27px;
-}
-
 /* HERO */
 
 .hero {
-  min-height: 660px;
+  min-height: 820px;
+  height: 100svh;
+  max-height: 950px;
   display: flex;
   align-items: center;
+  position: relative;
   background:
-    linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.62), rgba(0,0,0,.25)),
-    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85")
+    linear-gradient(90deg, rgba(0,0,0,.94) 0%, rgba(0,0,0,.65) 48%, rgba(0,0,0,.12) 100%),
+    linear-gradient(0deg, rgba(0,0,0,.75), transparent 45%),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2200&q=90")
     center/cover no-repeat;
 }
 
 .hero-content {
-  max-width: 680px;
-  padding: 100px 0;
+  padding-top: 90px;
+  max-width: 730px;
+  position: relative;
+  z-index: 2;
 }
 
-.eyebrow {
+.hero-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   color: var(--red);
-  font-weight: 900;
+  font-size: 11px;
+  font-weight: 800;
   letter-spacing: 4px;
-  font-size: 13px;
-  margin-bottom: 18px;
+  margin-bottom: 25px;
+}
+
+.hero-label:before {
+  content: "";
+  width: 38px;
+  height: 2px;
+  background: var(--red);
 }
 
 .hero h1 {
-  font-size: clamp(42px, 7vw, 76px);
-  line-height: 1.05;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(70px, 10vw, 128px);
   font-weight: 900;
-  margin-bottom: 22px;
+  line-height: .83;
+  letter-spacing: -2px;
   text-transform: uppercase;
 }
 
 .hero h1 span {
   color: var(--red);
+  display: block;
 }
 
-.hero p {
-  color: #ddd;
-  font-size: 18px;
-  max-width: 540px;
-  margin-bottom: 30px;
+.hero-description {
+  max-width: 490px;
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 30px 0;
 }
 
-.hero-buttons {
+.hero-actions {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
 }
 
-/* INTRO STRIP */
-
-.info-strip {
-  background: var(--red);
-  padding: 23px 0;
+.hero-bottom {
+  position: absolute;
+  bottom: 38px;
+  left: 0;
+  width: 100%;
+  z-index: 2;
 }
 
-.info-inner {
+.hero-bottom-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
+  color: #bbb;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
 
-.info-inner strong {
-  font-size: 19px;
+.scroll-indicator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-/* SECTION GENERAL */
+.scroll-indicator:before {
+  content: "";
+  height: 1px;
+  width: 40px;
+  background: var(--red);
+}
+
+/* TICKER */
+
+.ticker {
+  overflow: hidden;
+  background: var(--red);
+  padding: 18px 0;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 28s linear infinite;
+}
+
+.ticker-track span {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 0 30px;
+  white-space: nowrap;
+}
+
+.ticker-track span:after {
+  content: "✦";
+  margin-left: 55px;
+  color: rgba(0,0,0,.55);
+}
+
+@keyframes ticker {
+  to { transform: translateX(-50%); }
+}
+
+/* SECTION HEADINGS */
 
 section {
-  padding: 90px 0;
+  padding: 115px 0;
 }
 
-.section-heading {
-  text-align: center;
-  margin-bottom: 48px;
+.section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 55px;
 }
 
-.section-heading .eyebrow {
-  margin-bottom: 10px;
+.kicker {
+  color: var(--red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin-bottom: 14px;
 }
 
-.section-heading h2 {
-  font-size: clamp(30px, 5vw, 46px);
-  line-height: 1.15;
+.section-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(45px, 6vw, 70px);
+  line-height: .95;
+  font-weight: 800;
   text-transform: uppercase;
 }
 
-.section-heading p {
-  color: var(--gray);
-  margin-top: 13px;
+.section-description {
+  max-width: 360px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
 }
 
 /* SERVICES */
 
 .services {
-  background: #101010;
+  background: #0d0d0d;
 }
 
 .service-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  gap: 16px;
 }
 
 .service-card {
-  background: #1a1a1a;
-  border: 1px solid #292929;
-  padding: 32px 27px;
-  border-bottom: 3px solid var(--red);
-  transition: .3s;
+  min-height: 260px;
+  position: relative;
+  padding: 32px;
+  background: linear-gradient(145deg, #1b1b1b, #101010);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: .35s;
+}
+
+.service-card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--red);
+  transition: .4s;
 }
 
 .service-card:hover {
-  transform: translateY(-6px);
-  background: #202020;
+  transform: translateY(-7px);
+  border-color: rgba(226,27,45,.6);
+  background: #1b1b1b;
+}
+
+.service-card:hover:before {
+  width: 100%;
 }
 
 .service-number {
   color: var(--red);
-  font-size: 30px;
-  font-weight: 900;
-  margin-bottom: 14px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 25px;
 }
 
 .service-card h3 {
-  font-size: 21px;
-  margin-bottom: 12px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 29px;
   text-transform: uppercase;
+  margin-bottom: 12px;
 }
 
 .service-card p {
-  color: #aaa;
-  font-size: 15px;
+  color: #999;
+  font-size: 12px;
+  line-height: 1.9;
 }
 
 /* ABOUT */
@@ -262,269 +428,574 @@ section {
   background: var(--black);
 }
 
-.about-grid {
+.about-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1.05fr .95fr;
   align-items: center;
-  gap: 55px;
+  gap: 75px;
 }
 
-.about-image {
+.about-visual {
   position: relative;
+  padding: 0 25px 25px 0;
 }
 
-.about-image img {
-  width: 100%;
-  height: 460px;
+.about-visual img {
+  height: 550px;
   object-fit: cover;
-  display: block;
-  border-radius: 5px;
-  border: 1px solid #333;
+  filter: brightness(.85);
 }
 
-.about-image::after {
+.about-visual:after {
   content: "";
   position: absolute;
+  right: 0;
+  bottom: 0;
   width: 75%;
   height: 75%;
-  border: 4px solid var(--red);
-  top: 22px;
-  left: -18px;
-  z-index: -1;
+  border-right: 3px solid var(--red);
+  border-bottom: 3px solid var(--red);
+  pointer-events: none;
 }
 
-.about-text h2 {
-  font-size: clamp(32px, 5vw, 48px);
-  line-height: 1.1;
-  margin-bottom: 20px;
+.about-stamp {
+  position: absolute;
+  left: -20px;
+  bottom: 50px;
+  background: var(--red);
+  padding: 22px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1;
   text-transform: uppercase;
 }
 
-.about-text h2 span {
-  color: var(--red);
+.about-copy .section-title {
+  margin-bottom: 25px;
 }
 
-.about-text p {
+.about-copy p {
   color: #aaa;
-  margin-bottom: 18px;
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 17px;
 }
 
-.about-points {
-  margin: 25px 0;
+.about-list {
+  margin: 30px 0;
+  display: grid;
+  gap: 16px;
 }
 
-.about-points div {
-  margin-bottom: 12px;
-  font-weight: bold;
+.about-list div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 12px;
+  font-weight: 700;
 }
 
-.about-points span {
+.check {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  background: rgba(226,27,45,.15);
   color: var(--red);
-  margin-right: 10px;
+  border: 1px solid rgba(226,27,45,.4);
+}
+
+/* FEATURE STRIP */
+
+.feature-strip {
+  background: #151515;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 38px 0;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+
+.feature {
+  padding: 10px 20px;
+  border-right: 1px solid var(--line);
+}
+
+.feature:last-child {
+  border: 0;
+}
+
+.feature strong {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 25px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.feature span {
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
 }
 
 /* GALLERY */
 
 .gallery {
-  background: #111;
+  background: #0d0d0d;
 }
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  grid-template-rows: 250px 250px;
+  gap: 13px;
 }
 
-.gallery-grid img {
-  width: 100%;
-  height: 260px;
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  background: #222;
+}
+
+.gallery-item:first-child {
+  grid-row: span 2;
+}
+
+.gallery-item img {
+  height: 100%;
   object-fit: cover;
-  border-radius: 4px;
-  transition: .3s;
+  transition: transform .7s, filter .5s;
+  filter: brightness(.78);
 }
 
-.gallery-grid img:hover {
-  transform: scale(1.025);
+.gallery-item:hover img {
+  transform: scale(1.08);
+  filter: brightness(1);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 20px 18px;
+  background: linear-gradient(transparent, rgba(0,0,0,.9));
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
 /* CTA */
 
 .cta {
+  padding: 105px 0;
   text-align: center;
   background:
-    linear-gradient(rgba(0,0,0,.83), rgba(0,0,0,.9)),
-    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85")
-    center/cover no-repeat;
+    linear-gradient(rgba(0,0,0,.8), rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=90")
+    center/cover fixed;
 }
 
-.cta h2 {
-  font-size: clamp(32px, 5vw, 48px);
-  text-transform: uppercase;
-  margin-bottom: 15px;
+.cta .section-title {
+  max-width: 780px;
+  margin: auto;
 }
 
 .cta p {
-  color: #ccc;
-  margin-bottom: 27px;
+  max-width: 520px;
+  margin: 22px auto 30px;
+  color: #bbb;
+  font-size: 13px;
+  line-height: 1.9;
 }
 
 /* CONTACT */
 
 .contact {
-  background: #101010;
+  background: #0b0b0b;
 }
 
-.contact-grid {
+.contact-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 65px;
 }
 
-.contact-info h3 {
-  font-size: 27px;
-  margin-bottom: 18px;
+.contact-details h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 38px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
 }
 
-.contact-info p {
-  color: #aaa;
-  margin-bottom: 17px;
+.contact-details > p {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 30px;
 }
 
-.contact-item {
-  padding: 15px 0;
-  border-bottom: 1px solid #292929;
+.contact-row {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
 }
 
-.contact-item strong {
-  color: var(--red);
+.contact-row span {
   display: block;
-  margin-bottom: 5px;
+  color: var(--red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 7px;
+}
+
+.contact-row strong,
+.contact-row a {
+  font-size: 15px;
 }
 
 .contact-form {
-  background: #1a1a1a;
-  padding: 30px;
-  border: 1px solid #303030;
-  border-radius: 5px;
+  background: #151515;
+  border: 1px solid var(--line);
+  padding: 38px;
 }
 
 .contact-form h3 {
-  font-size: 24px;
-  margin-bottom: 20px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 35px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.contact-form > p {
+  color: #999;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
 }
 
 .contact-form input,
-.contact-form textarea {
+.contact-form textarea,
+.contact-form select {
   width: 100%;
-  padding: 14px;
-  margin-bottom: 15px;
-  background: #0c0c0c;
-  border: 1px solid #393939;
+  padding: 15px;
+  background: #090909;
   color: white;
-  border-radius: 3px;
-  font: inherit;
+  border: 1px solid #333;
+  outline: none;
+  font-size: 12px;
+  margin-bottom: 14px;
+  border-radius: 0;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: var(--red);
 }
 
 .contact-form textarea {
-  min-height: 120px;
+  min-height: 125px;
   resize: vertical;
+}
+
+.contact-form select {
+  color: #aaa;
 }
 
 .contact-form button {
   width: 100%;
   cursor: pointer;
-  font-size: 15px;
+}
+
+.form-note {
+  color: #777;
+  font-size: 10px;
+  line-height: 1.7;
+  margin-top: 14px;
 }
 
 /* FOOTER */
 
 footer {
-  background: #070707;
-  border-top: 1px solid #292929;
-  padding: 30px 0;
-  text-align: center;
+  background: #050505;
+  border-top: 1px solid var(--line);
+  padding: 40px 0;
 }
 
-footer p {
-  color: #888;
-  font-size: 13px;
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
 }
 
-footer .logo {
-  margin-bottom: 10px;
+.footer-copy {
+  color: #777;
+  font-size: 10px;
+  line-height: 2;
 }
 
-/* MOBILE */
+.footer-phone {
+  color: var(--red);
+  font-weight: 800;
+  font-size: 14px;
+}
 
-@media (max-width: 800px) {
-  .menu-btn {
+/* FLOATING CALL BUTTON */
+
+.floating-call {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 900;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: var(--red);
+  color: white;
+  border-radius: 50%;
+  font-size: 24px;
+  box-shadow: 0 5px 30px rgba(226,27,45,.4);
+  transition: .3s;
+}
+
+.floating-call:hover {
+  transform: scale(1.1);
+  background: white;
+  color: var(--red);
+}
+
+/* SCROLL ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .nav-links {
+    gap: 18px;
+  }
+
+  .about-layout {
+    gap: 40px;
+  }
+
+  .contact-layout {
+    gap: 35px;
+  }
+
+  .gallery-grid {
+    grid-template-rows: 210px 210px;
+  }
+}
+
+@media(max-width: 720px) {
+  .nav {
+    height: 72px;
+  }
+
+  .menu-toggle {
     display: block;
   }
 
   .nav-links {
     display: none;
     position: absolute;
-    top: 78px;
+    top: 72px;
     left: 0;
     width: 100%;
-    background: #101010;
     padding: 25px 5%;
+    background: rgba(8,8,8,.98);
     flex-direction: column;
-    align-items: flex-start;
-    border-bottom: 2px solid var(--red);
+    align-items: stretch;
+    gap: 23px;
+    border-bottom: 1px solid var(--red);
   }
 
   .nav-links.active {
     display: flex;
   }
 
+  .nav-links a:not(.nav-cta) {
+    font-size: 13px;
+  }
+
+  .nav-cta {
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 740px;
+    height: 90svh;
+    background-position: 62% center;
+  }
+
+  .hero h1 {
+    font-size: clamp(68px, 16vw, 100px);
+  }
+
+  .hero-bottom-inner {
+    font-size: 8px;
+  }
+
+  section {
+    padding: 80px 0;
+  }
+
+  .section-top {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .section-description {
+    margin-top: 20px;
+  }
+
   .service-grid {
     grid-template-columns: 1fr 1fr;
   }
 
-  .about-grid,
-  .contact-grid {
+  .service-card {
+    padding: 24px 19px;
+    min-height: 245px;
+  }
+
+  .about-layout,
+  .contact-layout {
     grid-template-columns: 1fr;
   }
 
-  .about-image img {
-    height: 350px;
+  .about-visual img {
+    height: 400px;
   }
 
   .gallery-grid {
     grid-template-columns: 1fr 1fr;
+    grid-template-rows: 240px 190px;
+  }
+
+  .gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 20px;
+  }
+
+  .feature:last-child {
+    border: 0;
+  }
+
+  .cta {
+    background-attachment: scroll;
   }
 }
 
-@media (max-width: 520px) {
-  section {
-    padding: 65px 0;
-  }
-
-  .service-grid,
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery-grid img {
-    height: 240px;
+@media(max-width: 480px) {
+  .container {
+    width: 88%;
   }
 
   .hero {
-    min-height: 590px;
+    min-height: 700px;
   }
 
-  .hero p {
-    font-size: 16px;
+  .hero-description {
+    font-size: 13px;
   }
 
-  .info-inner {
-    justify-content: center;
-    text-align: center;
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-bottom-inner {
+    letter-spacing: 1px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 215px;
+  }
+
+  .about-visual img {
+    height: 320px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 260px 220px 220px;
+  }
+
+  .gallery-item:first-child {
+    grid-column: auto;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
 
   .contact-form {
-    padding: 22px;
+    padding: 23px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *:before, *:after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
   }
 }
 </style>
@@ -533,10 +1004,13 @@ footer .logo {
 <body>
 
 <header>
-  <nav class="container">
-    <a href="#home" class="logo">ART'S <span>DETAILING 209</span></a>
+  <nav class="nav container">
+    <a href="#home" class="logo">
+      ART'S <span>DETAILING 209</span>
+      <small>PREMIUM VEHICLE CARE</small>
+    </a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
 
     <div class="nav-links" id="navLinks">
       <a href="#home">HOME</a>
@@ -544,196 +1018,330 @@ footer .logo {
       <a href="#about">ABOUT</a>
       <a href="#gallery">GALLERY</a>
       <a href="#contact">CONTACT</a>
-      <a href="tel:2094102799" class="btn">CALL NOW</a>
+      <a href="tel:2094102799" class="nav-cta">CALL NOW ↗</a>
     </div>
   </nav>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
   <div class="container">
-    <div class="hero-content">
-      <div class="eyebrow">ART'S DETAILING 209</div>
-      <h1>BRING BACK<br>THAT <span>SHOWROOM</span><br>SHINE.</h1>
-      <p>
-        Your vehicle deserves more than an ordinary wash.
-        Give it the attention, care, and shine it deserves.
+    <div class="hero-content reveal">
+      <div class="hero-label">ART'S DETAILING 209 · TURLOCK, CA</div>
+
+      <h1>
+        BEYOND<br>
+        THE <span>SHINE.</span>
+      </h1>
+
+      <p class="hero-description">
+        Every detail matters. Give your vehicle the attention it deserves
+        with a clean, polished look that stands out.
       </p>
-      <div class="hero-buttons">
-        <a href="#contact" class="btn">GET IN TOUCH</a>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn">REQUEST A QUOTE ↗</a>
         <a href="tel:2094102799" class="btn btn-outline">CALL (209) 410-2799</a>
       </div>
     </div>
   </div>
+
+  <div class="hero-bottom">
+    <div class="container hero-bottom-inner">
+      <span>DETAIL. REFINE. SHINE.</span>
+      <span class="scroll-indicator">SCROLL TO EXPLORE</span>
+    </div>
+  </div>
 </section>
 
-<div class="info-strip">
-  <div class="container info-inner">
-    <strong>YOUR CAR. OUR ATTENTION TO DETAIL.</strong>
-    <a href="tel:2094102799"><strong>(209) 410-2799</strong></a>
+<!-- MOVING TEXT -->
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>PREMIUM VEHICLE CARE</span>
+    <span>ATTENTION TO DETAIL</span>
+    <span>YOUR RIDE DESERVES BETTER</span>
+    <span>PREMIUM VEHICLE CARE</span>
+    <span>ATTENTION TO DETAIL</span>
+    <span>YOUR RIDE DESERVES BETTER</span>
   </div>
 </div>
 
+<!-- SERVICES -->
+
 <section class="services" id="services">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">WHAT WE DO</div>
-      <h2>DETAILING SERVICES</h2>
-      <p>Give your vehicle the clean, refreshed look it deserves.</p>
+
+    <div class="section-top reveal">
+      <div>
+        <div class="kicker">01 / WHAT WE DO</div>
+        <h2 class="section-title">DETAILING<br><span class="red">DONE RIGHT.</span></h2>
+      </div>
+
+      <p class="section-description">
+        From a refreshed interior to a polished exterior,
+        explore detailing options for your vehicle.
+        Contact us to confirm available services.
+      </p>
     </div>
 
     <div class="service-grid">
-      <div class="service-card">
+
+      <div class="service-card reveal">
         <div class="service-number">01</div>
-        <h3>Interior Detailing</h3>
-        <p>Refresh your vehicle's interior and bring back a clean, comfortable feel.</p>
+        <h3>Interior Detail</h3>
+        <p>Give your cabin a refreshed feel with attention to interior surfaces and details.</p>
       </div>
 
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-number">02</div>
-        <h3>Exterior Detailing</h3>
-        <p>Give your vehicle's exterior the attention it needs for a clean, polished appearance.</p>
+        <h3>Exterior Detail</h3>
+        <p>Refresh your vehicle's exterior and bring back a clean, polished appearance.</p>
       </div>
 
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-number">03</div>
         <h3>Full Detail</h3>
         <p>A complete interior and exterior refresh for your vehicle.</p>
       </div>
 
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-number">04</div>
         <h3>Paint Enhancement</h3>
-        <p>Improve your vehicle's finish and bring out a deeper-looking shine.</p>
+        <p>Improve the appearance of your paint and bring out a deeper-looking shine.</p>
       </div>
 
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-number">05</div>
         <h3>Deep Cleaning</h3>
         <p>Give your vehicle extra attention with a more thorough cleaning.</p>
       </div>
 
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-number">06</div>
         <h3>Custom Requests</h3>
-        <p>Have something specific in mind? Get in touch to discuss your needs.</p>
+        <p>Have a specific detailing request? Get in touch to discuss your vehicle.</p>
       </div>
+
     </div>
   </div>
 </section>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
-  <div class="container about-grid">
+  <div class="container about-layout">
 
-    <div class="about-image">
+    <div class="about-visual reveal">
       <img
-        src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=85"
-        alt="Professional vehicle detailing and car care"
+        src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1400&q=90"
+        alt="Professional car detailing"
         loading="lazy"
-        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85';"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=90';"
       >
+      <div class="about-stamp">DETAIL<br>MATTERS.</div>
     </div>
 
-    <div class="about-text">
-      <div class="eyebrow">ABOUT ART'S DETAILING 209</div>
-      <h2>YOUR VEHICLE.<br><span>OUR PASSION.</span></h2>
+    <div class="about-copy reveal">
+      <div class="kicker">02 / ABOUT THE BUSINESS</div>
+
+      <h2 class="section-title">
+        YOUR VEHICLE.<br>
+        <span class="red">OUR FOCUS.</span>
+      </h2>
 
       <p>
-        At Art's Detailing 209, the goal is simple:
-        help vehicles look their best with attention to the details
-        that make a difference.
+        Welcome to Art's Detailing 209. A vehicle is more than just
+        transportation. It's something you take pride in, and it deserves
+        the right attention.
       </p>
 
       <p>
-        Whether your vehicle needs a fresh interior, a clean exterior,
-        or a complete refresh, get in touch to discuss your detailing needs.
+        Whether you're looking for a refreshed interior, a cleaner exterior,
+        or a complete detail, reach out and let's talk about your vehicle.
       </p>
 
-      <div class="about-points">
-        <div><span>✓</span> Attention to detail</div>
-        <div><span>✓</span> Care for your vehicle</div>
-        <div><span>✓</span> Focus on a quality finish</div>
+      <div class="about-list">
+        <div><span class="check">✓</span> Attention to the details</div>
+        <div><span class="check">✓</span> Vehicle-focused care</div>
+        <div><span class="check">✓</span> A cleaner, refreshed look</div>
       </div>
 
-      <a href="tel:2094102799" class="btn">CONTACT US</a>
+      <a href="tel:2094102799" class="btn">LET'S TALK ↗</a>
     </div>
 
   </div>
 </section>
+
+<!-- FEATURE STRIP -->
+
+<div class="feature-strip">
+  <div class="container feature-grid">
+
+    <div class="feature">
+      <strong>THE DETAILS</strong>
+      <span>Make the difference</span>
+    </div>
+
+    <div class="feature">
+      <strong>YOUR VEHICLE</strong>
+      <span>Deserves attention</span>
+    </div>
+
+    <div class="feature">
+      <strong>THE FINISH</strong>
+      <span>Speaks for itself</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- GALLERY -->
 
 <section class="gallery" id="gallery">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">THE DETAIL MATTERS</div>
-      <h2>THE FINISH SPEAKS</h2>
-      <p>A look at the clean, polished automotive style we love.</p>
+
+    <div class="section-top reveal">
+      <div>
+        <div class="kicker">03 / THE VISUAL EXPERIENCE</div>
+        <h2 class="section-title">THE ART OF<br><span class="red">THE FINISH.</span></h2>
+      </div>
+
+      <p class="section-description">
+        A look at the automotive style and detailing inspiration behind
+        Art's Detailing 209.
+      </p>
     </div>
 
     <div class="gallery-grid">
-      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Clean luxury car" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="Polished sports car" loading="lazy">
-      <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85" alt="Automotive exterior" loading="lazy">
+
+      <div class="gallery-item reveal">
+        <img
+          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=90"
+          alt="Luxury sports car"
+          loading="lazy"
+        >
+        <div class="gallery-caption">The Exterior</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img
+          src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=90"
+          alt="Professional detailing"
+          loading="lazy"
+        >
+        <div class="gallery-caption">The Detail</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img
+          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=90"
+          alt="Premium vehicle"
+          loading="lazy"
+        >
+        <div class="gallery-caption">The Shine</div>
+      </div>
+
     </div>
   </div>
 </section>
 
+<!-- CALL TO ACTION -->
+
 <section class="cta">
-  <div class="container">
-    <div class="eyebrow">READY FOR A CLEANER RIDE?</div>
-    <h2>LET'S GET YOUR VEHICLE LOOKING RIGHT.</h2>
-    <p>Reach out to Art's Detailing 209 to discuss your vehicle.</p>
-    <a href="tel:2094102799" class="btn">CALL (209) 410-2799</a>
+  <div class="container reveal">
+    <div class="kicker">04 / YOUR NEXT DETAIL STARTS HERE</div>
+
+    <h2 class="section-title">
+      GIVE YOUR RIDE<br>
+      THE <span class="red">ATTENTION</span><br>
+      IT DESERVES.
+    </h2>
+
+    <p>
+      Ready to talk about your vehicle? Contact Art's Detailing 209
+      and ask about available detailing services.
+    </p>
+
+    <a href="tel:2094102799" class="btn">CALL (209) 410-2799 ↗</a>
   </div>
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">GET IN TOUCH</div>
-      <h2>CONTACT ART'S DETAILING</h2>
-      <p>Have a question or want to discuss a detail? Get in touch.</p>
+
+    <div class="section-top reveal">
+      <div>
+        <div class="kicker">05 / GET IN TOUCH</div>
+        <h2 class="section-title">LET'S GET<br><span class="red">STARTED.</span></h2>
+      </div>
+
+      <p class="section-description">
+        Have questions or want to discuss a detail?
+        Send a request or give us a call.
+      </p>
     </div>
 
-    <div class="contact-grid">
+    <div class="contact-layout">
 
-      <div class="contact-info">
-        <h3>LET'S TALK ABOUT YOUR VEHICLE.</h3>
+      <div class="contact-details reveal">
+        <h3>CONTACT THE TEAM.</h3>
+
         <p>
-          Contact Art's Detailing 209 to ask about services
+          Get in touch with Art's Detailing 209 to ask about services
           and discuss what your vehicle needs.
         </p>
 
-        <div class="contact-item">
-          <strong>PHONE</strong>
-          <a href="tel:2094102799">(209) 410-2799</a>
+        <div class="contact-row">
+          <span>PHONE NUMBER</span>
+          <strong><a href="tel:2094102799">(209) 410-2799</a></strong>
         </div>
 
-        <div class="contact-item">
-          <strong>LOCATION</strong>
-          <span>Turlock, California</span>
+        <div class="contact-row">
+          <span>LOCATION</span>
+          <strong>Turlock, California</strong>
         </div>
 
-        <div class="contact-item">
-          <strong>BUSINESS</strong>
-          <span>Art's Detailing 209</span>
+        <div class="contact-row">
+          <span>BUSINESS</span>
+          <strong>Art's Detailing 209</strong>
         </div>
       </div>
 
-      <form class="contact-form" id="contactForm">
-        <h3>REQUEST INFORMATION</h3>
+      <form class="contact-form reveal" id="contactForm">
+        <h3>REQUEST A QUOTE.</h3>
+        <p>Tell us a little about your vehicle and what you're looking for.</p>
 
-        <input type="text" id="name" placeholder="Your Name" required>
-        <input type="tel" id="phone" placeholder="Your Phone Number" required>
-        <input type="text" id="vehicle" placeholder="Vehicle (Year / Make / Model)">
-        <textarea id="message" placeholder="Tell us what your vehicle needs..." required></textarea>
+        <div class="form-grid">
+          <input id="name" type="text" placeholder="Your name" required>
+          <input id="phone" type="tel" placeholder="Your phone number" required>
+        </div>
 
-        <button type="submit" class="btn">SEND REQUEST</button>
+        <input id="vehicle" type="text" placeholder="Vehicle year, make and model">
 
-        <p style="font-size:12px;color:#999;margin-top:12px;">
-          This demo form opens a text message to the business.
-          Review the message and send it from your phone.
-        </p>
+        <select id="service" required>
+          <option value="">Select a service</option>
+          <option>Interior detailing</option>
+          <option>Exterior detailing</option>
+          <option>Full detail</option>
+          <option>Paint enhancement</option>
+          <option>Deep cleaning</option>
+          <option>Other / Not sure</option>
+        </select>
+
+        <textarea id="message" placeholder="Tell us more about your vehicle..." required></textarea>
+
+        <button type="submit" class="btn">SEND REQUEST ↗</button>
+
+        <div class="form-note">
+          Submitting opens a text message on your device.
+          Review and send the message to the business.
+        </div>
       </form>
 
     </div>
@@ -742,46 +1350,91 @@ footer .logo {
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-  <div class="container">
-    <div class="logo">ART'S <span>DETAILING 209</span></div>
-    <p>Professional Vehicle Care | Turlock, California</p>
-    <p style="margin-top:10px;">© 2026 Art's Detailing 209. Demo website.</p>
-    <p style="margin-top:10px;"><a href="tel:2094102799">(209) 410-2799</a></p>
+  <div class="container footer-inner">
+
+    <div>
+      <a href="#home" class="logo">
+        ART'S <span>DETAILING 209</span>
+        <small>PREMIUM VEHICLE CARE</small>
+      </a>
+    </div>
+
+    <div class="footer-copy">
+      Turlock, California<br>
+      © 2026 Art's Detailing 209. Demo website.
+    </div>
+
+    <a href="tel:2094102799" class="footer-phone">
+      (209) 410-2799 ↗
+    </a>
+
   </div>
 </footer>
 
+<!-- MOBILE CALL BUTTON -->
+
+<a href="tel:2094102799" class="floating-call" aria-label="Call Art's Detailing 209">
+  ☎
+</a>
+
 <script>
-const menuBtn = document.getElementById("menuBtn");
+const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuBtn.addEventListener("click", () => {
+menuToggle.addEventListener("click", () => {
   navLinks.classList.toggle("active");
+  menuToggle.textContent = navLinks.classList.contains("active") ? "×" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
   });
 });
 
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-  e.preventDefault();
+// Scroll reveal animations
+const revealItems = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12
+  });
+
+  revealItems.forEach(item => observer.observe(item));
+} else {
+  revealItems.forEach(item => item.classList.add("visible"));
+}
+
+// Quote request opens a text message
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
 
   const name = document.getElementById("name").value.trim();
   const phone = document.getElementById("phone").value.trim();
   const vehicle = document.getElementById("vehicle").value.trim();
+  const service = document.getElementById("service").value;
   const message = document.getElementById("message").value.trim();
 
-  const body =
-    "Hello, my name is " + name +
-    ". My phone number is " + phone +
-    ". Vehicle: " + vehicle +
-    ". Message: " + message;
+  const text =
+    "Hello, I'm interested in detailing.%0A%0A" +
+    "Name: " + encodeURIComponent(name) + "%0A" +
+    "Phone: " + encodeURIComponent(phone) + "%0A" +
+    "Vehicle: " + encodeURIComponent(vehicle || "Not provided") + "%0A" +
+    "Service: " + encodeURIComponent(service) + "%0A" +
+    "Message: " + encodeURIComponent(message);
 
-  const smsLink = "sms:2094102799?body=" + encodeURIComponent(body);
-
-  window.location.href = smsLink;
+  window.location.href = "sms:2094102799?body=" + text;
 });
 </script>
 
