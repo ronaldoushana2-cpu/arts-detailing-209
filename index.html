@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Art's Detailing 209 | Professional Auto Detailing</title>
+<meta name="description" content="Give your vehicle the care it deserves. Contact Art's Detailing 209 at (209) 410-2799 for professional vehicle detailing.">
+
+<style>
+:root {
+  --red: #e32636;
+  --black: #090909;
+  --dark: #151515;
+  --gray: #999;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: var(--red);
+  color: white;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: .3s;
+  border: 2px solid var(--red);
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--red);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: black;
+}
+
+/* NAVIGATION */
+
+header {
+  background: rgba(8,8,8,.97);
+  border-bottom: 1px solid #292929;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.nav-links a:hover {
+  color: var(--red);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 27px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 660px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.62), rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 680px;
+  padding: 100px 0;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-weight: 900;
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.05;
+  font-weight: 900;
+  margin-bottom: 22px;
+  text-transform: uppercase;
+}
+
+.hero h1 span {
+  color: var(--red);
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 18px;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* INTRO STRIP */
+
+.info-strip {
+  background: var(--red);
+  padding: 23px 0;
+}
+
+.info-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.info-inner strong {
+  font-size: 19px;
+}
+
+/* SECTION GENERAL */
+
+section {
+  padding: 90px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 10px;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.section-heading p {
+  color: var(--gray);
+  margin-top: 13px;
+}
+
+/* SERVICES */
+
+.services {
+  background: #101010;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: #1a1a1a;
+  border: 1px solid #292929;
+  padding: 32px 27px;
+  border-bottom: 3px solid var(--red);
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  background: #202020;
+}
+
+.service-number {
+  color: var(--red);
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.service-card h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.service-card p {
+  color: #aaa;
+  font-size: 15px;
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--black);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px;
+  border: 1px solid #333;
+}
+
+.about-image::after {
+  content: "";
+  position: absolute;
+  width: 75%;
+  height: 75%;
+  border: 4px solid var(--red);
+  top: 22px;
+  left: -18px;
+  z-index: -1;
+}
+
+.about-text h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.about-text h2 span {
+  color: var(--red);
+}
+
+.about-text p {
+  color: #aaa;
+  margin-bottom: 18px;
+}
+
+.about-points {
+  margin: 25px 0;
+}
+
+.about-points div {
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.about-points span {
+  color: var(--red);
+  margin-right: 10px;
+}
+
+/* GALLERY */
+
+.gallery {
+  background: #111;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.025);
+}
+
+/* CTA */
+
+.cta {
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,0,0,.83), rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.cta h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  color: #ccc;
+  margin-bottom: 27px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #101010;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contact-info h3 {
+  font-size: 27px;
+  margin-bottom: 18px;
+}
+
+.contact-info p {
+  color: #aaa;
+  margin-bottom: 17px;
+}
+
+.contact-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #292929;
+}
+
+.contact-item strong {
+  color: var(--red);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.contact-form {
+  background: #1a1a1a;
+  padding: 30px;
+  border: 1px solid #303030;
+  border-radius: 5px;
+}
+
+.contact-form h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  background: #0c0c0c;
+  border: 1px solid #393939;
+  color: white;
+  border-radius: 3px;
+  font: inherit;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #070707;
+  border-top: 1px solid #292929;
+  padding: 30px 0;
+  text-align: center;
+}
+
+footer p {
+  color: #888;
+  font-size: 13px;
+}
+
+footer .logo {
+  margin-bottom: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: #101010;
+    padding: 25px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 2px solid var(--red);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  section {
+    padding: 65px 0;
+  }
+
+  .service-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 240px;
+  }
+
+  .hero {
+    min-height: 590px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .info-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a href="#home" class="logo">ART'S <span>DETAILING 209</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">HOME</a>
+      <a href="#services">SERVICES</a>
+      <a href="#about">ABOUT</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#contact">CONTACT</a>
+      <a href="tel:2094102799" class="btn">CALL NOW</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">ART'S DETAILING 209</div>
+      <h1>BRING BACK<br>THAT <span>SHOWROOM</span><br>SHINE.</h1>
+      <p>
+        Your vehicle deserves more than an ordinary wash.
+        Give it the attention, care, and shine it deserves.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn">GET IN TOUCH</a>
+        <a href="tel:2094102799" class="btn btn-outline">CALL (209) 410-2799</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="info-strip">
+  <div class="container info-inner">
+    <strong>YOUR CAR. OUR ATTENTION TO DETAIL.</strong>
+    <a href="tel:2094102799"><strong>(209) 410-2799</strong></a>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">WHAT WE DO</div>
+      <h2>DETAILING SERVICES</h2>
+      <p>Give your vehicle the clean, refreshed look it deserves.</p>
+    </div>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="service-number">01</div>
+        <h3>Interior Detailing</h3>
+        <p>Refresh your vehicle's interior and bring back a clean, comfortable feel.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">02</div>
+        <h3>Exterior Detailing</h3>
+        <p>Give your vehicle's exterior the attention it needs for a clean, polished appearance.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <h3>Full Detail</h3>
+        <p>A complete interior and exterior refresh for your vehicle.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">04</div>
+        <h3>Paint Enhancement</h3>
+        <p>Improve your vehicle's finish and bring out a deeper-looking shine.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">05</div>
+        <h3>Deep Cleaning</h3>
+        <p>Give your vehicle extra attention with a more thorough cleaning.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">06</div>
+        <h3>Custom Requests</h3>
+        <p>Have something specific in mind? Get in touch to discuss your needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+
+    <div class="about-image">
+      <img
+        src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=85"
+        alt="Professional vehicle detailing and car care"
+        loading="lazy"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85';"
+      >
+    </div>
+
+    <div class="about-text">
+      <div class="eyebrow">ABOUT ART'S DETAILING 209</div>
+      <h2>YOUR VEHICLE.<br><span>OUR PASSION.</span></h2>
+
+      <p>
+        At Art's Detailing 209, the goal is simple:
+        help vehicles look their best with attention to the details
+        that make a difference.
+      </p>
+
+      <p>
+        Whether your vehicle needs a fresh interior, a clean exterior,
+        or a complete refresh, get in touch to discuss your detailing needs.
+      </p>
+
+      <div class="about-points">
+        <div><span>✓</span> Attention to detail</div>
+        <div><span>✓</span> Care for your vehicle</div>
+        <div><span>✓</span> Focus on a quality finish</div>
+      </div>
+
+      <a href="tel:2094102799" class="btn">CONTACT US</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">THE DETAIL MATTERS</div>
+      <h2>THE FINISH SPEAKS</h2>
+      <p>A look at the clean, polished automotive style we love.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Clean luxury car" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="Polished sports car" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85" alt="Automotive exterior" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <div class="eyebrow">READY FOR A CLEANER RIDE?</div>
+    <h2>LET'S GET YOUR VEHICLE LOOKING RIGHT.</h2>
+    <p>Reach out to Art's Detailing 209 to discuss your vehicle.</p>
+    <a href="tel:2094102799" class="btn">CALL (209) 410-2799</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h2>CONTACT ART'S DETAILING</h2>
+      <p>Have a question or want to discuss a detail? Get in touch.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h3>LET'S TALK ABOUT YOUR VEHICLE.</h3>
+        <p>
+          Contact Art's Detailing 209 to ask about services
+          and discuss what your vehicle needs.
+        </p>
+
+        <div class="contact-item">
+          <strong>PHONE</strong>
+          <a href="tel:2094102799">(209) 410-2799</a>
+        </div>
+
+        <div class="contact-item">
+          <strong>LOCATION</strong>
+          <span>Turlock, California</span>
+        </div>
+
+        <div class="contact-item">
+          <strong>BUSINESS</strong>
+          <span>Art's Detailing 209</span>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>REQUEST INFORMATION</h3>
+
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Your Phone Number" required>
+        <input type="text" id="vehicle" placeholder="Vehicle (Year / Make / Model)">
+        <textarea id="message" placeholder="Tell us what your vehicle needs..." required></textarea>
+
+        <button type="submit" class="btn">SEND REQUEST</button>
+
+        <p style="font-size:12px;color:#999;margin-top:12px;">
+          This demo form opens a text message to the business.
+          Review the message and send it from your phone.
+        </p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="logo">ART'S <span>DETAILING 209</span></div>
+    <p>Professional Vehicle Care | Turlock, California</p>
+    <p style="margin-top:10px;">© 2026 Art's Detailing 209. Demo website.</p>
+    <p style="margin-top:10px;"><a href="tel:2094102799">(209) 410-2799</a></p>
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+  });
+});
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const vehicle = document.getElementById("vehicle").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  const body =
+    "Hello, my name is " + name +
+    ". My phone number is " + phone +
+    ". Vehicle: " + vehicle +
+    ". Message: " + message;
+
+  const smsLink = "sms:2094102799?body=" + encodeURIComponent(body);
+
+  window.location.href = smsLink;
+});
+</script>
+
+</body>
+</html>
